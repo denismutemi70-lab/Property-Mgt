@@ -1,0 +1,1359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="th-TH" original="Property Management">
+    <body>
+      <group id="body">
+        <trans-unit id="Table 1083154280 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allocated Units</source>
+          <target state="translated">Vitengo Vilivyotengwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 2971546435 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract End Date</source>
+          <target state="translated">Tarehe ya Kumalizika kwa Mkataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Contract End Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 446829322 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract Start Date</source>
+          <target state="translated">Tarehe ya Kuanza kwa Mkataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Contract Start Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 486908828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <target state="translated">Namba ya Hati</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target state="translated">Namba ya Mstari</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 3846472926 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Locked</source>
+          <target state="translated">Imefungwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Locked - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 1187530934 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Code</source>
+          <target state="translated">Msimbo wa Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Property Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 2951275221 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Code</source>
+          <target state="translated">Msimbo wa Kitengo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Unit Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 655095483 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Name</source>
+          <target state="translated">Jina la Kitengo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Unit Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1083154280 - Field 2072326376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Rate</source>
+          <target state="translated">Kiwango cha Kitengo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Allocated Units - Field Unit Rate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 389783846 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract</source>
+          <target state="translated">Mkataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Contract - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 389783846 - Field 527510034 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Billing Period</source>
+          <target state="translated">Kipindi cha Bili</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Contract - Field Billing Period - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 389783846 - Field 3004954119 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Code</source>
+          <target state="translated">Msimbo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Contract - Field Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 389783846 - Field 3178647430 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract Type</source>
+          <target state="translated">Aina ya Mkataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Contract - Field Contract Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 389783846 - Field 193748197 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Revenue Account</source>
+          <target state="translated">Akaunti ya Mapato</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Contract - Field Revenue Account - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Line</source>
+          <target state="translated">Mstari wa Malipo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target state="translated">Maelezo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 486908828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <target state="translated">Namba ya Hati</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 1303377601 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Global Dimension 1 Code</source>
+          <target state="translated">Msimbo wa Kipimo Kikuu 1</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Global Dimension 1 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 1337243520 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Global Dimension 2 Code</source>
+          <target state="translated">Msimbo wa Kipimo Kikuu 2</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Global Dimension 2 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 3320823955 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target state="translated">Namba ya Mstari</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Line No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 781257514 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 3 Code</source>
+          <target state="translated">Msimbo wa Kipimo Kifupi 3</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Shortcut Dimension 3 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 2711388939 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 4 Code</source>
+          <target state="translated">Msimbo wa Kipimo Kifupi 4</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Shortcut Dimension 4 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 405681708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 5 Code</source>
+          <target state="translated">Msimbo wa Kipimo Kifupi 5</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Shortcut Dimension 5 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 4126842061 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 6 Code</source>
+          <target state="translated">Msimbo wa Kipimo Kifupi 6</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Shortcut Dimension 6 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 2765633070 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 7 Code</source>
+          <target state="translated">Msimbo wa Kipimo Kifupi 7</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Shortcut Dimension 7 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 785667711 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shortcut Dimension 8 Code</source>
+          <target state="translated">Msimbo wa Kipimo Kifupi 8</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Shortcut Dimension 8 Code - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 3692706522 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Amount</source>
+          <target state="translated">Jumla ya Kiasi</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Total Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 655095483 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Name</source>
+          <target state="translated">Jina la Kitengo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Unit Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1575858159 - Field 2201133730 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Type</source>
+          <target state="translated">Aina ya Kitengo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment Line1 - Field Unit Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment</source>
+          <target state="translated">Malipo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 508884519 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Applied</source>
+          <target state="translated">Imetumika</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Applied - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 2369664869 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Created By</source>
+          <target state="translated">Iliyoundwa Na</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Created By - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 3561154705 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Currency</source>
+          <target state="translated">Sarafu</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Currency - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 4190130733 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target state="translated">Namba ya Mteja</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Customer No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 2972662832 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Date Created</source>
+          <target state="translated">Tarehe Iliyoundwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Date Created - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 3461834954 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target state="translated">Maelezo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Description - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 2363328873 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <target state="translated">Aina ya Hati</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Document Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 166038250 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice No.</source>
+          <target state="translated">Namba ya Ankara</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Invoice No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 1296262074 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>MyField</source>
+          <target state="translated">Sehemu Yangu</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field MyField - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 4200184881 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No.</source>
+          <target state="translated">Namba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 35450067 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted</source>
+          <target state="translated">Imewekwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Posted - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 3710982960 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <target state="translated">Tarehe ya Kuweka</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Posting Date - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 124629308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Receiving Bank</source>
+          <target state="translated">Benki Inayopokea</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Receiving Bank - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target state="translated">Hali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 121711749 - Field 3692706522 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total Amount</source>
+          <target state="translated">Jumla ya Kiasi</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Payment1 - Field Total Amount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1966893977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property</source>
+          <target state="translated">Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1966893977 - Field 3891454143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Location</source>
+          <target state="translated">Mahali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property - Field Location - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1966893977 - Field 390917702 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Location Name</source>
+          <target state="translated">Jina la Mahali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property - Field Location Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1966893977 - Field 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name</source>
+          <target state="translated">Jina</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property - Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1966893977 - Field 4200184881 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No.</source>
+          <target state="translated">Namba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property - Field No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1966893977 - Field 513339096 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Status</source>
+          <target state="translated">Hali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property - Field Status - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 1966893977 - Field 1878130204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type</source>
+          <target state="translated">Aina</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property - Field Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4188906741 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Management Setup</source>
+          <target state="translated">Mpangilio wa Usimamizi wa Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property Management Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4188906741 - Field 2442075311 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Nos.</source>
+          <target state="translated">Namba za Ankara</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property Management Setup - Field Invoice Nos. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4188906741 - Field 3260082923 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Template</source>
+          <target state="translated">Kiolezo cha Ankara</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property Management Setup - Field Invoice Template - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4188906741 - Field 4187729674 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Nos.</source>
+          <target state="translated">Namba za Malipo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property Management Setup - Field Payment Nos. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4188906741 - Field 970416965 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>PK</source>
+          <target state="translated">PK</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property Management Setup - Field PK - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 4188906741 - Field 2640522445 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Nos.</source>
+          <target state="translated">Namba za Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Property Management Setup - Field Property Nos. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 351994090 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Propery Units</source>
+          <target state="translated">Vitengo vya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Propery Units - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 351994090 - Field 1722090531 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allocated</source>
+          <target state="translated">Imetengwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Propery Units - Field Allocated - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 351994090 - Field 486908828 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <target state="translated">Namba ya Hati</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Propery Units - Field Document No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 351994090 - Field 3123372377 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line No.</source>
+          <target state="translated">Namba ya Mstari</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Propery Units - Field Line No - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 351994090 - Field 2961552353 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name</source>
+          <target state="translated">Jina</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Propery Units - Field Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 351994090 - Field 2072326376 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit Rate</source>
+          <target state="translated">Kiwango cha Kitengo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Propery Units - Field Unit Rate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 113552128 - NamedType 917367647" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Record type %1 is not supported by this workflow response.</source>
+          <target state="translated">Aina ya rekodi %1 haiwezi kutumiwa na jibu hili la mtiririko wa kazi.</target>
+          <note from="Developer" annotates="general" priority="2">Record type Customer is not supported by this workflow response.</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Approvals Mgmt. Pro - NamedType UnsupportedRecordTypeErr</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3217128417 - NamedType 3495882829" size-unit="char" translate="yes" xml:space="preserve">
+          <source>An approval request for Payment is canceled</source>
+          <target state="translated">Ombi la idhini la Malipo limefutwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Workflow Event Handling -Pr - NamedType PaymentCancelApprovalTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3217128417 - NamedType 827806987" size-unit="char" translate="yes" xml:space="preserve">
+          <source>An approval request for Payment is requested</source>
+          <target state="translated">Ombi la idhini la Malipo limeombwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Workflow Event Handling -Pr - NamedType PaymentSendApprovalTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3217128417 - NamedType 2070227434" size-unit="char" translate="yes" xml:space="preserve">
+          <source>An approval request for Property is canceled</source>
+          <target state="translated">Ombi la idhini la Mali limefutwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Workflow Event Handling -Pr - NamedType PropertyCancelApprovalTxt</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 3217128417 - NamedType 2782331720" size-unit="char" translate="yes" xml:space="preserve">
+          <source>An approval request for Property is requested</source>
+          <target state="translated">Ombi la idhini la Mali limeombwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Workflow Event Handling -Pr - NamedType PropertySendApprovalTxt</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allocated Units List Part</source>
+          <target state="translated">Sehemu ya Orodha ya Vitengo Vilivyotengwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Control 2971546435 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Contract End Date field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Tarehe ya Kumalizika kwa Mkataba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Control Contract End Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Control 446829322 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Contract Start Date field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Tarehe ya Kuanza kwa Mkataba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Control Contract Start Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Control 3846472926 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Locked field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Imefungwa.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Control Locked - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Control 1187530934 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Property Code field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Msimbo wa Mali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Control Property Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Control 2951275221 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Unit Code field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Msimbo wa Kitengo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Control Unit Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Control 655095483 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Unit Name field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jina la Kitengo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Control Unit Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Control 2072326376 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Unit Rate field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Kiwango cha Kitengo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Control Unit Rate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Action 746276264 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unallocate</source>
+          <target state="translated">Ondoa Ugawaji</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Action Edit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1842576363 - Action 3905608716 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unallocate Unit</source>
+          <target state="translated">Ondoa Ugawaji wa Kitengo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Allocated Units List Part - Action UnallocateUnit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 875314276 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract List</source>
+          <target state="translated">Orodha ya Mikataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Contract List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 875314276 - Control 527510034 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Billing Period field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Kipindi cha Bili.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Contract List - Control Billing Period - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 875314276 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Code field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Msimbo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Contract List - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 875314276 - Control 3178647430 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Contract Type field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Aina ya Mkataba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Contract List - Control Contract Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 875314276 - Control 193748197 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Revenue Account field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Akaunti ya Mapato.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Contract List - Control Revenue Account - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Card</source>
+          <target state="translated">Kadi ya Ankara</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">Jumla</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Control 3561154705 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Currency field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Sarafu.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Control Currency - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Control 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Customer No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba ya Mteja.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Control Customer No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Maelezo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Control 3710982960 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Posting Date field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Tarehe ya Kuweka.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Control Posting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Status field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Hali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Control 3692706522 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Total Amount field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jumla ya Kiasi.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Control Total Amount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 3860314472 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approvals</source>
+          <target state="translated">Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Approvals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 227370865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approval</source>
+          <target state="translated">Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Approval - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 803889193 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approve the requested changes.</source>
+          <target state="translated">Idhinisha mabadiliko yaliyoombwa.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Approve - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 803889193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approve</source>
+          <target state="translated">Idhinisha</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Approve - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 1013253961 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegate the requested changes to the substitute approver.</source>
+          <target state="translated">Peleka mabadiliko yaliyoombwa kwa mbadala wa mthibitishaji.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Delegate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 1013253961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegate</source>
+          <target state="translated">Wakilisha</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Delegate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 113888489 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reject the requested changes.</source>
+          <target state="translated">Kataa mabadiliko yaliyoombwa.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Reject - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 113888489 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reject</source>
+          <target state="translated">Kataa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Reject - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2605531708 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the Cancel Approval Request action</source>
+          <target state="translated">Inatekeleza kitendo cha Futa Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Cancel Approval Request - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2605531708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancel Approval Request</source>
+          <target state="translated">Futa Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Cancel Approval Request - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2605531708 - Method 1377591017 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Are you sure you want to cancel approval request for %1?</source>
+          <target state="translated">Je, una uhakika unataka kufuta ombi la idhini la %1?</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Cancel Approval Request - Method OnAction - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2493986398 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the Send Approval Request action</source>
+          <target state="translated">Inatekeleza kitendo cha Tuma Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Send Approval Request - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2493986398 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send Approval Request</source>
+          <target state="translated">Tuma Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Send Approval Request - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2493986398 - Method 1377591017 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Are you sure you want to send %1 for approval?</source>
+          <target state="translated">Je, una uhakika unataka kutuma %1 kwa idhini?</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Send Approval Request - Method OnAction - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 541936267 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the View Approvals action</source>
+          <target state="translated">Inatekeleza kitendo cha Angalia Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action View Approvals - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 541936267 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Approvals</source>
+          <target state="translated">Angalia Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action View Approvals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 1929393835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Functions</source>
+          <target state="translated">Vitendo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Functions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2282416948 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the Post action</source>
+          <target state="translated">Inatekeleza kitendo cha Weka</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Post - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2282416948 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post</source>
+          <target state="translated">Weka</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Post - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2071937805 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the Reopen action</source>
+          <target state="translated">Inatekeleza kitendo cha Fungua Tena</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Reopen - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2071937805 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reopen</source>
+          <target state="translated">Fungua Tena</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Reopen - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2071937805 - Method 1377591017 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Are you sure you want to Reopen %1?</source>
+          <target state="translated">Je, una uhakika unataka Kufungua Tena %1?</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Reopen - Method OnAction - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 2788961911 - Action 2071937805 - Method 1377591017 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Successfully reopened.</source>
+          <target state="translated">Imefunguliwa tena kwa mafanikio.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice Card - Action Reopen - Method OnAction - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Page 246126157 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice List</source>
+          <target state="translated">Orodha ya Ankara</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 246126157 - Control 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Customer No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba ya Mteja.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice List - Control Customer No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 246126157 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Maelezo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice List - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 246126157 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice List - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 246126157 - Control 3710982960 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Posting Date field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Tarehe ya Kuweka.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice List - Control Posting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 246126157 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Status field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Hali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice List - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 246126157 - Control 3692706522 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Total Amount field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jumla ya Kiasi.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Invoice List - Control Total Amount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Card</source>
+          <target state="translated">Kadi ya Malipo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">Jumla</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 3561154705 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Currency field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Sarafu.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control Currency - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Customer No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba ya Mteja.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control Customer No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Maelezo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 3710982960 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Posting Date field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Tarehe ya Kuweka.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control Posting Date - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 124629308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Receiving Bank field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Benki Inayopokea.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control Receiving Bank - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Status field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Hali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Control 3692706522 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Total Amount field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jumla ya Kiasi.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Control Total Amount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 3860314472 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approvals</source>
+          <target state="translated">Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Approvals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 227370865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approval</source>
+          <target state="translated">Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Approval - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 803889193 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approve the requested changes.</source>
+          <target state="translated">Idhinisha mabadiliko yaliyoombwa.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Approve - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 803889193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approve</source>
+          <target state="translated">Idhinisha</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Approve - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 1013253961 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegate the requested changes to the substitute approver.</source>
+          <target state="translated">Peleka mabadiliko yaliyoombwa kwa mbadala wa mthibitishaji.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Delegate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 1013253961 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegate</source>
+          <target state="translated">Wakilisha</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Delegate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 113888489 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reject the requested changes.</source>
+          <target state="translated">Kataa mabadiliko yaliyoombwa.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Reject - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 113888489 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reject</source>
+          <target state="translated">Kataa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Reject - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2605531708 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the Cancel Approval Request action</source>
+          <target state="translated">Inatekeleza kitendo cha Futa Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Cancel Approval Request - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2605531708 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancel Approval Request</source>
+          <target state="translated">Futa Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Cancel Approval Request - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2605531708 - Method 1377591017 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Are you sure you want to cancel approval request for %1?</source>
+          <target state="translated">Je, una uhakika unataka kufuta ombi la idhini la %1?</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Cancel Approval Request - Method OnAction - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2493986398 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the Send Approval Request action</source>
+          <target state="translated">Inatekeleza kitendo cha Tuma Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Send Approval Request - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2493986398 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send Approval Request</source>
+          <target state="translated">Tuma Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Send Approval Request - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2493986398 - Method 1377591017 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Are you sure you want to send %1 for approval?</source>
+          <target state="translated">Je, una uhakika unataka kutuma %1 kwa idhini?</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Send Approval Request - Method OnAction - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 541936267 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the View Approvals action</source>
+          <target state="translated">Inatekeleza kitendo cha Angalia Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action View Approvals - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 541936267 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>View Approvals</source>
+          <target state="translated">Angalia Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action View Approvals - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 1929393835 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Functions</source>
+          <target state="translated">Vitendo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Functions - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2282416948 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Post</source>
+          <target state="translated">Weka</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Post - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2071937805 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Executes the Reopen action</source>
+          <target state="translated">Inatekeleza kitendo cha Fungua Tena</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Reopen - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2071937805 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reopen</source>
+          <target state="translated">Fungua Tena</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Reopen - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2071937805 - Method 1377591017 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Are you sure you want to Reopen %1?</source>
+          <target state="translated">Je, una uhakika unataka Kufungua Tena %1?</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Reopen - Method OnAction - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Page 552098306 - Action 2071937805 - Method 1377591017 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Successfully reopened.</source>
+          <target state="translated">Imefunguliwa tena kwa mafanikio.</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Card - Action Reopen - Method OnAction - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Page 3074347584 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Line</source>
+          <target state="translated">Mstari wa Malipo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Line - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3074347584 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Maelezo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Line - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3074347584 - Control 3692706522 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Total Amount field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jumla ya Kiasi.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Line - Control Total Amount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3074347584 - Control 655095483 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Unit Name field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jina la Kitengo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Line - Control Unit Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3074347584 - Control 2201133730 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Unit Type field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Aina ya Kitengo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment Line - Control Unit Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2899127012 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment List</source>
+          <target state="translated">Orodha ya Malipo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2899127012 - Control 4190130733 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Customer No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba ya Mteja.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment List - Control Customer No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2899127012 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Maelezo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment List - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2899127012 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment List - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2899127012 - Control 124629308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Receiving Bank field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Benki Inayopokea.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment List - Control Receiving Bank - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2899127012 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Status field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Hali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment List - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2899127012 - Control 3692706522 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Total Amount field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jumla ya Kiasi.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Payment List - Control Total Amount - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Card</source>
+          <target state="translated">Kadi ya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">Jumla</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Control 3891454143 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Location field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Mahali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Control Location - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Name field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jina.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Status field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Hali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Type field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Aina.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Control Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Control 3052018849 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Units</source>
+          <target state="translated">Vitengo vya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Control Property Units List part - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 227370865 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approval</source>
+          <target state="translated">Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action Approval - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 3058963394 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approval Request</source>
+          <target state="translated">Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action ApprovalRequest - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 803889193 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approve</source>
+          <target state="translated">Idhinisha</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action Approve - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 4119187462 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delegate Approval</source>
+          <target state="translated">Wakilisha Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action Delgate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 36190024 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import/Export Property Units</source>
+          <target state="translated">Ingiza/Toa Vitengo vya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action Export - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 36190024 - Method 1377591017 - NamedType 2346885236" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Property Units,Download Property Units Template</source>
+          <target state="translated">Ingiza Vitengo vya Mali,Pakua Kiolezo cha Vitengo vya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action Export - Method OnAction - NamedType Options</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 113888489 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reject</source>
+          <target state="translated">Kataa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action Reject - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 1234931829 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send Approval</source>
+          <target state="translated">Tuma Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action SendApproval - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 788258546 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Cancel Approval request</source>
+          <target state="translated">Futa Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action Cancel - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 473448325 - Action 1829548432 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Submit Approval request</source>
+          <target state="translated">Wasilisha Ombi la Idhini</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Card - Action Submit - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1589260687 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property List</source>
+          <target state="translated">Orodha ya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property List - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1589260687 - Control 3891454143 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Location field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Mahali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property List - Control Location - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1589260687 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Name field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jina.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property List - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1589260687 - Control 4200184881 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the No. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property List - Control No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1589260687 - Control 513339096 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Status field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Hali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property List - Control Status - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1589260687 - Control 1878130204 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Type field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Aina.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property List - Control Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4188906741 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Management Setup</source>
+          <target state="translated">Mpangilio wa Usimamizi wa Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Management Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4188906741 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>General</source>
+          <target state="translated">Jumla</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Management Setup - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 4188906741 - Control 2442075311 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Invoice Nos. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba za Ankara.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Management Setup - Control Invoice Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4188906741 - Control 4187729674 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Payment Nos. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba za Malipo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Management Setup - Control Payment Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 4188906741 - Control 2640522445 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Property Nos. field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Namba za Mali.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Management Setup - Control Property Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3052018849 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Units List part</source>
+          <target state="translated">Sehemu ya Orodha ya Vitengo vya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Units List part - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3052018849 - Control 2961552353 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Name field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Jina.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Units List part - Control Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3052018849 - Control 2072326376 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Unit Rate field.</source>
+          <target state="translated">Inabainisha thamani ya sehemu ya Kiwango cha Kitengo.</target>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Property Units List part - Control Unit Rate - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prperty Management Role centre</source>
+          <target state="translated">Kituo cha Jukumu la Usimamizi wa Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 821689635 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice</source>
+          <target state="translated">Ankara</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 3105004054 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approved Invoice</source>
+          <target state="translated">Ankara Iliyoidhinishwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Approved Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 1364119452 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice</source>
+          <target state="translated">Ankara</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Invoice1 - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 3888822604 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Invoice</source>
+          <target state="translated">Ankara Iliyowekwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Posted Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 1966893977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property</source>
+          <target state="translated">Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Property - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 1325878416 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property list</source>
+          <target state="translated">Orodha ya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Propertys - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 2076317000 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Approved Receipts</source>
+          <target state="translated">Risiti Zilizoidhinishwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Approved Receipts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 245531330 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posted Receipts</source>
+          <target state="translated">Risiti Zilizowekwa</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Posted Receipts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 966610113 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Receipts</source>
+          <target state="translated">Risiti</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Receipts - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 2176459415 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Reports</source>
+          <target state="translated">Ripoti</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Reports - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 1514883969 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Setup</source>
+          <target state="translated">Mpangilio</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 389783846 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract Types</source>
+          <target state="translated">Aina za Mikataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Contract - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 3048422664 - Action 4188906741 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Management Setup</source>
+          <target state="translated">Mpangilio wa Usimamizi wa Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Prperty Management Role centre - Action Property Management Setup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="XmlPort 2565805731 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export Units</source>
+          <target state="translated">Toa Vitengo</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">XmlPort Export Units - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="XmlPort 454488964 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Import Property Units</source>
+          <target state="translated">Ingiza Vitengo vya Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">XmlPort Import Units - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 523354100 - Control 3178647430 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>contract type</source>
+          <target state="translated">aina ya mkataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card - Control Contract Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 523354100 - Control 1667436407 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+          <source>contract type name</source>
+          <target state="translated">jina la aina ya mkataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card - Control Contract Type Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1994964448 - Field 3178647430 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1994964448">
+          <source>Contract Type</source>
+          <target state="translated">Aina ya Mkataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Customer - Field Contract Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1994964448 - Field 1667436407 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1994964448">
+          <source>Contract Type Name</source>
+          <target state="translated">Jina la Aina ya Mkataba</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Customer - Field Contract Type Name - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Profile 1936969512 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Property Manager</source>
+          <target state="translated">Msimamizi wa Mali</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Profile Property Manager - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 907492870 - EnumValue 18652612 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source/>
+          <target state="translated"/>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Payment Type - EnumValue  - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 907492870 - EnumValue 821689635 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice</source>
+          <target state="translated">Ankara</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Payment Type - EnumValue Invoice - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 907492870 - EnumValue 3081714176 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Receipt</source>
+          <target state="translated">Risiti</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum Payment Type - EnumValue Receipt - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="EnumExtension 1878856189 - EnumValue 1487485508 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Enum 1878856189">
+          <source>Pending Approval</source>
+          <target state="translated">Idhini Inayosubiri</target>
+          <note from="Developer" annotates="general" priority="2"/>
+          <note from="Xliff Generator" annotates="general" priority="3">EnumExtension Approval Status - EnumValue Pending Approval - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,49 @@
+{
+  "id": "f51c6036-f806-4c0f-90eb-21ddf56ebcb4",
+  "name": "Property Management",
+  "publisher": "Impax Business Solutions Ltd",
+  "version": "1.0.0.1",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [  
+        {
+        "id": "437dbf0e-84ff-417a-965d-ed2bb9650972",
+        "name": "Base Application",
+        "publisher": "Microsoft",
+        "version": "26.6.0.0"
+    },
+    {
+        "id": "63ca2fa4-4f03-4f2b-a480-172fef340d3f",
+        "name": "System Application",
+        "publisher": "Microsoft",
+        "version": "26.6.0.0"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": " 26.6.0.0",
+  "idRanges": [
+    {
+      "from": 70100,
+      "to": 70499
+    }    
+  ],
+  
+  "resourceExposurePolicy": {
+    "allowDebugging": false,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false,
+    "applyToDevExtension": false
+  },
+  "runtime": "10.0",
+  "features": [
+    "NoImplicitWith",
+    "TranslationFile"    
+  ],
+  "target": "OnPrem"
+}
